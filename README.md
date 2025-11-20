@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
 ![HuggingFace](https://img.shields.io/badge/🤗-TRL%20%26%20PEFT-yellow)
-![Status](https://img.shields.io/badge/Status-Completed-success)
 
 This repository contains implementations of modern **LLM Alignment** techniques, moving beyond traditional Supervised Fine-Tuning (SFT) to align models with human preferences.
 
