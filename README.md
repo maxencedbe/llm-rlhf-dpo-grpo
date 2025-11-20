@@ -42,7 +42,7 @@ The notebook explores the following steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/llm-alignment-dpo-grpo.git](https://github.com/maxencedbe/llm-rlhf-dpo-grpo.git)
+    git clone [https://github.com/maxencedbe/llm-alignment-dpo-grpo.git](https://github.com/maxencedbe/llm-rlhf-dpo-grpo.git)
     cd llm-alignment-dpo-grpo
     ```
 
