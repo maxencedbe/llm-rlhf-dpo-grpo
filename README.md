@@ -38,7 +38,7 @@ The notebook explores the following steps:
 * **Bradley-Terry Model:** The mathematical foundation for modeling preference probabilities in DPO.
 * **Group Advantage:** How GRPO estimates the quality of a generation relative to other generations for the same prompt.
 
-## 🛠️ Installation & Usage
+## 🛠️ Installation & Usage 
 
 1.  **Clone the repository:**
     ```bash
